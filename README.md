@@ -126,5 +126,4 @@ Raw dataset issues handled:
 ## 👤 Author
 
 **Manoj Kumar**  
-Data Analyst | Delhi NCR  
-[GitHub](https://github.com/Manoj152004) · [LinkedIn](https://linkedin.com/in/your-profile)
+Data Scientist | Delhi NCR  
